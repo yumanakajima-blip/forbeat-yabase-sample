@@ -1,386 +1,408 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>フォルビート八橋｜秋田市八橋本町の新築賃貸マンション（内見予約）</title>
-<meta name="description" content="秋田市八橋本町、中庭のある新築賃貸マンション「フォルビート八橋」。1LDK・2LDK、全24戸。積水ハウス施工、高遮音床、駐車場1台無料、インターネット無料。内見のご予約はこちらから。">
+<title>フォルビート八橋の間取りと賃料（試作）</title>
+<meta name="description" content="秋田市八橋本町の新築賃貸マンション、フォルビート八橋（24戸・2026年3月完成）。1LDK・2LDKの間取りと賃料、設備、駐車場、内見の予約について。※試作です。">
 <meta name="robots" content="noindex, nofollow">
-<!-- OGP: [要確認] -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+:root {
+
+  --c-bg: #F7F3EA;
+  --c-ink: #2B2F28;
+  --c-accent: #1F4634;
+  --c-accent-hover: #1D4030;
+  --c-accent-soft: #E3E8DC;
+  --c-badge: #B49A5E;
+  --c-line: #D8D2C4;
+  --c-ink-60: #7D7D76;
+  --c-ph: #C9C3B4;
+
+  --font-head: "Shippori Mincho", "Yu Mincho", "YuMincho", serif;
+  --font-body: "Zen Kaku Gothic New", "Yu Gothic", "YuGothic", sans-serif;
+
+  --fs-xs: 13px; --fs-base: 16px; --fs-md: 20px; --fs-lg: 26px; --fs-xl: 40px;
+
+  --s4: 4px; --s8: 8px; --s16: 16px; --s24: 24px; --s40: 40px; --s72: 72px; --s120: 120px; --s168: 168px;
+
+  --section-y: var(--s168);
+  --container: 1200px;
+  --gutter: 48px;
+  --header-h: 80px;
+  --measure: 34em;
+}
+@media (min-width: 768px) and (max-width: 1295px) {
+  :root { --gutter: 72px; }
+}
+@media (max-width: 767px) {
+  :root {
+    --fs-md: 18px; --fs-lg: 22px; --fs-xl: 28px;
+    --section-y: 96px;
+    --gutter: 20px;
+    --header-h: 56px;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+body {
+  margin: 0;
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 500; margin: 0; }
+p { margin: 0; }
+p + p { margin-top: var(--s24); }
+a { color: inherit; }
+img, svg { max-width: 100%; }
+.container { max-width: calc(var(--container) + var(--gutter) * 2); margin: 0 auto; padding: 0 var(--gutter); }
+.section { padding: var(--section-y) 0; }
+.section--minor { padding: var(--s120) 0; }
+@media (max-width: 767px) { .section--minor { padding: var(--s72) 0; } }
+.prose { max-width: var(--measure); }
+.xs { font-size: var(--fs-xs); line-height: 1.6; letter-spacing: 0.08em; }
+.num { font-feature-settings: "tnum"; letter-spacing: 0.02em; }
+.nowrap { white-space: nowrap; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+
+.h2 { font-size: var(--fs-lg); line-height: 1.6; letter-spacing: 0.12em; }
+.h2--multi { line-height: 2.0; }
+.h2--rule::after { content: ""; display: block; width: 40px; height: 1px; background: var(--c-ink); margin-top: var(--s16); }
+.lead { font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; margin-top: var(--s40); }
+@media (max-width: 767px) { .lead { margin-top: var(--s24); } }
+
+.ph { background: var(--c-ph); position: relative; display: flex; align-items: flex-end; justify-content: flex-end; }
+.ph-note { font-size: var(--fs-xs); line-height: 1.6; letter-spacing: 0.08em; padding: var(--s8) var(--s16); }
+.photo { margin: 0; overflow: hidden; }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo .ph-note { position: relative; padding: var(--s4) var(--s8); background: var(--c-bg); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s8);
+  font-family: var(--font-body); font-weight: 500; letter-spacing: 0.08em; text-decoration: none;
+  border: 1px solid var(--c-accent); cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { height: 56px; min-width: 200px; padding: 0 32px; border-radius: 6px; background: var(--c-accent); color: var(--c-bg); font-size: var(--fs-base); }
+.btn-primary:hover { background: var(--c-accent-hover); border-color: var(--c-accent-hover); }
+.btn-secondary { height: 48px; padding: 0 24px; border-radius: 6px; background: transparent; color: var(--c-accent); font-size: var(--fs-base); }
+.btn-small { height: 40px; padding: 0 20px; border-radius: 4px; background: transparent; color: var(--c-accent); font-size: var(--fs-xs); }
+.btn-secondary:hover, .btn-small:hover { background: var(--c-accent-soft); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: .4; cursor: not-allowed; pointer-events: none; }
+.btn .arrow { width: 16px; height: 16px; flex: none; }
+
+.dummy-band { margin: 0; padding: var(--s8) var(--gutter); text-align: center; border-bottom: 1px solid var(--c-line); }
+
+.site-header { height: var(--header-h); border-bottom: 1px solid var(--c-line); }
+.site-header .container { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--s24); }
+.brand { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); letter-spacing: 0.12em; text-decoration: none; }
+.brand small { font-family: var(--font-body); font-size: var(--fs-xs); font-weight: 400; letter-spacing: 0.08em; margin-left: var(--s4); }
+.gnav ul { display: flex; gap: var(--s40); list-style: none; margin: 0; padding: 0; }
+.gnav a { text-decoration: none; letter-spacing: 0.24em; padding-bottom: var(--s4); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.gnav a:hover { border-bottom-color: var(--c-accent); }
+.header-actions { display: flex; align-items: center; gap: var(--s40); }
+@media (max-width: 1023px) { .gnav ul { gap: var(--s24); } .gnav a { letter-spacing: 0.08em; } }
+@media (max-width: 767px) {
+  .site-header { height: auto; }
+  .site-header .container { height: auto; flex-direction: column; align-items: flex-start; gap: 0; padding-top: var(--s16); padding-bottom: var(--s8); }
+  .header-actions { width: 100%; }
+  .gnav ul { gap: var(--s16); flex-wrap: wrap; }
+  .gnav a { font-size: var(--fs-xs); letter-spacing: 0.08em; display: inline-block; padding: var(--s8) 0; }
+}
+
+.hero { position: relative; height: calc(100svh - var(--header-h)); min-height: 520px; }
+.hero .ph { position: absolute; inset: 0; }
+.hero-inner { position: absolute; left: 0; right: 0; top: 10%; text-align: center; padding: 0 var(--gutter); }
+.hero .photo img { object-position: 50% 0; }
+.hero-copy { display: block; font-size: var(--fs-xl); line-height: 1.5; letter-spacing: 0.16em; }
+.hero-sub { display: block; font-family: var(--font-body); font-weight: 400; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; margin-top: var(--s24); }
+.hero-asof { margin-top: var(--s8); }
+.hero .btn-primary { margin-top: var(--s40); }
+
+.split { display: grid; grid-template-columns: 33.333% 1fr; }
+.split .ph { min-height: 640px; }
+.split-text { padding-left: calc(48vw - 33.333vw); padding-right: var(--gutter); padding-top: 160px; }
+.split-text > * { max-width: 560px; }
+@media (max-width: 767px) {
+  .split { grid-template-columns: 1fr; }
+  .split .ph { min-height: 0; aspect-ratio: 3 / 2; }
+  .split-text { padding: var(--s40) var(--gutter) 0; }
+}
+.qa-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--c-line); }
+.qa-list li, .qa-list > div { padding: var(--s24) 0; border-bottom: 1px solid var(--c-line); }
+.qa-list dd { margin: 0; }
+.qa-list .q { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; }
+.qa-list .a { margin-top: var(--s8); }
+
+.wide-card { display: flex; align-items: center; justify-content: space-between; gap: var(--s24); max-width: 450px; min-height: 80px; margin-top: var(--s72); padding: var(--s16) var(--s24); border: 1px solid var(--c-ink-60); border-radius: 4px; text-decoration: none; transition: background-color .2s; }
+.wide-card:hover { background: var(--c-accent-soft); }
+.wide-card .t { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; display: block; }
+.wide-card .arrow { width: 20px; height: 20px; flex: none; color: var(--c-accent); }
+
+.rooms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; list-style: none; margin: 0; padding: 0; }
+@media (max-width: 767px) { .rooms-grid { grid-template-columns: 1fr; } }
+.room-card { border: 1px solid var(--c-line); display: flex; flex-direction: column; }
+.room-card .plan { margin: 0; aspect-ratio: 3 / 2; display: flex; flex-direction: column; justify-content: center; padding: var(--s24) var(--s40); border-bottom: 1px solid var(--c-line); }
+.room-card .plan svg { display: block; width: 100%; height: auto; color: var(--c-ink); }
+.room-card .plan text { font-family: var(--font-body); }
+.plan-note { margin-top: var(--s16); }
+.facilities { margin-top: var(--s120); }
+.facilities-title { font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; }
+.facility-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s24); margin: var(--s24) 0 0; }
+.facility-grid dt { font-size: var(--fs-xs); letter-spacing: 0.08em; padding-bottom: var(--s8); border-bottom: 1px solid var(--c-ink); }
+.facility-grid dd { margin: var(--s8) 0 0; }
+@media (max-width: 1023px) { .facility-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 479px) { .facility-grid { grid-template-columns: 1fr; gap: var(--s16); } }
+@media (max-width: 1023px) { .room-card .plan { padding: var(--s16) var(--s8); } }
+.room-ph { aspect-ratio: 3 / 2; border-bottom: 1px solid var(--c-line); }
+.room-body { padding: 32px; display: flex; flex-direction: column; gap: var(--s8); flex: 1; }
+.tags { display: flex; flex-wrap: wrap; gap: var(--s8); list-style: none; margin: 0; padding: 0; }
+.tag { display: inline-flex; align-items: center; height: 24px; padding: 0 var(--s8); border: 1px solid var(--c-ink-60); border-radius: 4px; font-size: var(--fs-xs); line-height: 1; letter-spacing: 0.08em; }
+.room-name { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; margin-top: var(--s8); }
+.price { font-family: var(--font-body); }
+.price { line-height: 1.6; }
+.price .n { font-size: var(--fs-lg); letter-spacing: 0.02em; }
+.price .u { font-size: var(--fs-xs); letter-spacing: 0.08em; margin-left: 2px; }
+.terms { display: grid; grid-template-columns: auto 1fr; gap: var(--s4) var(--s16); margin: var(--s8) 0 0; }
+.terms dt, .terms dd { margin: 0; }
+
+@media (min-width: 768px) {
+  .room-card:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; }
+  .room-card:last-child:nth-child(odd) .plan { flex: 0 0 50%; border-bottom: 0; border-right: 1px solid var(--c-line); }
+}
+
+.data { width: 100%; border-collapse: collapse; }
+.data caption { text-align: left; font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; padding-bottom: var(--s16); }
+.data th, .data td { text-align: left; vertical-align: top; padding: var(--s16) var(--s16) var(--s16) 0; border-bottom: 1px solid var(--c-line); }
+.data thead th { border-bottom-color: var(--c-ink); }
+.data tbody th { font-weight: 500; width: 11em; }
+.building + .rooms-grid { margin-top: var(--s72); }
+.building { max-width: 760px; }
+@media (max-width: 767px) { .data tbody th { width: 7em; } .building + .rooms-grid { margin-top: var(--s40); } }
+
+.faq { border-top: 1px solid var(--c-line); max-width: 760px; }
+.faq details { border-bottom: 1px solid var(--c-line); }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--s16); padding: var(--s24) 0; font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "＋"; font-family: var(--font-body); flex: none; }
+.faq details[open] summary::after { content: "－"; }
+.faq .ans { padding: 0 0 var(--s24); }
+
+.site-footer { border-top: 1px solid var(--c-line); padding: var(--s120) 0 var(--s72); }
+.footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s72); }
+.footer-nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s16); }
+.footer-nav a { letter-spacing: 0.24em; text-decoration: none; }
+.footer-nav a:hover { text-decoration: underline; }
+.copyright { margin-top: var(--s72); }
+@media (max-width: 767px) { .footer-grid { grid-template-columns: 1fr; gap: var(--s40); } .site-footer { padding-bottom: calc(var(--s72) + 64px); } }
+
+.body-after-lead { margin-top: var(--s72); }
+@media (max-width: 767px) { .body-after-lead { margin-top: var(--s40); } }
+.room-body p + p { margin-top: 0; }
+
+.side-tab { position: fixed; right: 0; top: 30%; width: 56px; height: 320px; display: flex; align-items: center; justify-content: center; background: var(--c-accent); color: var(--c-bg); text-decoration: none; writing-mode: vertical-rl; font-weight: 500; font-size: var(--fs-base); letter-spacing: 0.12em; border-radius: 6px 0 0 6px; transition: background-color .2s; z-index: 10; }
+.side-tab:hover { background: var(--c-accent-hover); }
+.side-tab:active { transform: translateY(1px); }
+
+.bottom-bar { display: none; }
+@media (max-width: 767px) {
+  .side-tab { display: none; }
+  .bottom-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; height: 64px; padding: 7px var(--gutter); gap: var(--s8); background: var(--c-bg); border-top: 1px solid var(--c-line); z-index: 10; }
+  .bottom-bar[hidden] { display: none; }
+  .bottom-bar .btn-primary { flex: 1; height: 48px; min-width: 0; }
+  .bottom-bar .close { width: 48px; height: 48px; padding: 0; border-radius: 4px; background: transparent; color: var(--c-accent); border: 1px solid var(--c-ink-60); font-size: var(--fs-md); cursor: pointer; }
+  .bottom-bar .close:hover { background: var(--c-accent-soft); }
+}
+</style>
 </head>
 <body>
 
+<p class="dummy-band xs" role="note">これは確認用の試作です。物件の情報は2026年9月時点の掲載情報をもとにしており、確認中の項目を含みます。</p>
+
 <header class="site-header">
-  <p class="site-header__name">フォルビート八橋</p>
-  <a class="site-header__link" href="#reserve">内見予約</a>
+  <div class="container">
+    <a class="brand" href="#top">フォルビート八橋<small>（試作）</small></a>
+    <div class="header-actions">
+      <nav class="gnav" aria-label="サイト内">
+        <ul>
+          <li><a href="#rooms">間取りと賃料</a></li>
+          <li><a href="#reserve">内見の予約</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="#company">会社概要</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
 </header>
 
-<main>
+<main id="top">
 
-  <!-- 5.1 ファーストビュー -->
-  <section id="top" class="fv" aria-labelledby="fv-heading">
-    <div class="fv__text-col">
-      <p class="fv__property-name">フォルビート八橋</p>
-      <h1 id="fv-heading" class="fv__heading">
-        <span class="fv__line fv__line--1">街の便利さと、</span>
-        <span class="fv__line fv__line--2">緑の余白。</span>
+  <section class="hero" aria-labelledby="hero-title">
+    <figure class="ph photo"><img src="assets/img/gen/exterior.jpg" alt="3階建ての建物の外観（生成画像によるイメージ）" width="2400" height="1350" loading="eager" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
+    <div class="hero-inner">
+      <h1 id="hero-title">
+        <span class="hero-copy"><span class="nowrap">八橋本町の、</span><span class="nowrap">新築24戸</span></span>
+        <span class="hero-sub">フォルビート八橋・<span class="nowrap">秋田市</span></span>
       </h1>
-      <div class="fv__panel">
-        <p class="fv__sub">買い物にも車にも便利な街なかに、<span class="nobr">中庭のある新築の住まい。</span></p>
-        <p class="fv__meta">2026年3月完成／全24戸／1LDK・2LDK</p>
-        <p class="fv__address-full">秋田県秋田市八橋本町6丁目8-14</p>
-        <a class="btn btn--terra fv__cta" href="#reserve">内見を予約する</a>
-      </div>
-    </div>
-    <div class="fv__photo-wrap">
-      <div class="fv__sub-overlay">
-        <p>買い物にも車にも便利な街なかに、<span class="nobr">中庭のある新築の住まい。</span></p>
-      </div>
-      <span class="fv__address" aria-hidden="true"><span class="fv__address-dot"></span>秋田市八橋本町</span>
-      <figure class="fv__figure">
-        <img class="fv__photo" src="assets/img/placeholder/hero-building.jpg" alt="中庭の植栽と3階建ての外観（イメージ）">
-        <span class="tentative">イメージ（仮）</span>
-      </figure>
+      <a class="btn btn-primary" href="#rooms">間取りと賃料を見る<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
     </div>
   </section>
 
-  <!-- 5.2 こんな方へ -->
-  <section id="scenes" class="scenes" aria-labelledby="scenes-heading">
-    <h2 id="scenes-heading" class="section-heading"><span class="nobr">暮らしの場面から、</span><span class="nobr">選ぶ。</span></h2>
+  <section class="section" id="rooms" aria-labelledby="h-rooms">
+    <div class="container">
+      <h2 class="h2 h2--rule" id="h-rooms">間取りと賃料</h2>
+      <p class="lead prose">1LDKと2LDKの2タイプです。金額は月額で、2026年9月時点の掲載情報です <span class="todo">[要確認]</span>。</p>
 
-    <article class="scene scene--1">
-      <figure class="scene__figure">
-        <img src="assets/img/placeholder/scene-living.jpg" alt="光の入るリビング（イメージ）">
-        <span class="tentative">イメージ（仮）</span>
-      </figure>
-      <div class="scene__text">
-        <h3><span class="nobr">夜勤明けの朝、</span><span class="nobr">静かな部屋で眠る。</span></h3>
-        <p>上の階からの音を抑える高遮音床。カーテンを引けば、朝でも自分の時間に戻れます。帰り道に八橋パブリで買い物を済ませ、車はそのまま敷地の駐車場へ。</p>
-      </div>
-    </article>
+      <table class="data building body-after-lead">
+        <caption>建物と立地</caption>
+        <tbody>
+          <tr><th scope="row">所在地</th><td>秋田県秋田市八橋本町6丁目8-14</td></tr>
+          <tr><th scope="row">交通</th><td>秋田駅までバス約12〜17分 <span class="todo">[要確認]</span></td></tr>
+          <tr><th scope="row">周辺</th><td>八橋パブリ（スーパー・ホームセンター・飲食店）、八橋運動公園が近い。歯科医療専門学校まで徒歩約3分、市役所まで徒歩約16分、官公庁まで徒歩約20分</td></tr>
+          <tr><th scope="row">構造・階数</th><td>3階建て。構造は <span class="todo">[要確認]</span></td></tr>
+          <tr><th scope="row">総戸数</th><td class="num">24戸</td></tr>
+          <tr><th scope="row">施工</th><td>積水ハウス（シャーメゾン）</td></tr>
+          <tr><th scope="row">完成</th><td class="num">2026年3月（新築）</td></tr>
+          <tr><th scope="row">管理会社</th><td>株式会社秋田住宅流通センター</td></tr>
+        </tbody>
+      </table>
 
-    <article class="scene scene--2">
-      <figure class="scene__figure">
-        <img src="assets/img/placeholder/scene-dining.jpg" alt="窓辺のダイニング（イメージ）">
-        <span class="tentative">イメージ（仮）</span>
-      </figure>
-      <div class="scene__text">
-        <h3><span class="nobr">知らない街でも、</span><span class="nobr">帰る場所が整っている。</span></h3>
-        <p>新築の部屋に、オートロックと宅配ボックス。インターネットは無料で使えます。はじめての街でも、引っ越したその日から暮らしを始められます。</p>
-      </div>
-    </article>
-  </section>
+      <ul class="rooms-grid">
+        <li class="room-card" id="type-1ldk">
+          <figure class="ph room-ph photo"><img src="assets/img/gen/room-1ldk.jpg" alt="1LDKのリビング（生成画像によるイメージ）" width="1600" height="1067" loading="lazy" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
+          <div class="room-body">
+            <h3 class="room-name">1LDK</h3>
+            <p>45.29〜45.90㎡</p>
+            <p class="price"><span class="n num">88,000〜98,000</span><span class="u">円／月</span><span class="xs">　＋共益費 6,500〜7,500円</span></p>
+          </div>
+        </li>
+        <li class="room-card" id="type-2ldk">
+          <figure class="ph room-ph photo"><img src="assets/img/gen/room-2ldk.jpg" alt="2LDKのリビングと対面式キッチン（生成画像によるイメージ）" width="1600" height="1067" loading="lazy" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
+          <div class="room-body">
+            <h3 class="room-name">2LDK</h3>
+            <p>62.65㎡</p>
+            <p class="price"><span class="n num">109,000〜111,000</span><span class="u">円／月</span><span class="xs">　＋共益費 7,000〜7,500円</span></p>
+          </div>
+        </li>
+      </ul>
+      <dl class="terms plan-note xs">
+        <dt>敷金／礼金</dt><dd>1か月／2か月 <span class="todo">[要確認]</span></dd>
+        <dt>契約</dt><dd>普通借家・24か月 <span class="todo">[要確認]</span></dd>
+        <dt>空室</dt><dd>日によって変わるため、<a href="https://www.ajrc.co.jp/rent_feature/result/334146" rel="noopener">管理会社の空室一覧</a>（外部サイト）で確かめてください</dd>
+      </dl>
 
-  <!-- 5.3 Instagram リール -->
-  <section id="reels" class="reels" aria-labelledby="reels-heading">
-    <div class="reels__intro">
-      <h2 id="reels-heading" class="section-heading"><span class="nobr">動画で、</span><span class="nobr">先に歩いてみる。</span></h2>
-      <p class="section-lead">部屋の中、中庭、まわりの街並み。Instagram のリールで紹介しています。</p>
-    </div>
-
-    <div class="reels__scroller" tabindex="0" role="region" aria-label="Instagram リール（横にスクロールできます）">
-      <article class="reel" data-reel-url="" data-reel-theme="room-tour">
-        <div class="reel__frame" aria-hidden="true">
-          <!-- 本番はここに Instagram 公式埋め込みコードを差し込む -->
-          <svg class="reel__play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 16.5L32 24L20 31.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-        </div>
-        <h3 class="reel__title">ルームツアー</h3>
-        <p class="reel__note">リールは準備中です [要確認]</p>
-      </article>
-
-      <article class="reel" data-reel-url="" data-reel-theme="courtyard">
-        <div class="reel__frame" aria-hidden="true">
-          <svg class="reel__play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 16.5L32 24L20 31.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-        </div>
-        <h3 class="reel__title">中庭</h3>
-        <p class="reel__note">リールは準備中です [要確認]</p>
-      </article>
-
-      <article class="reel" data-reel-url="" data-reel-theme="area">
-        <div class="reel__frame" aria-hidden="true">
-          <svg class="reel__play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 16.5L32 24L20 31.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-        </div>
-        <h3 class="reel__title">周辺環境</h3>
-        <p class="reel__note">リールは準備中です [要確認]</p>
-      </article>
-    </div>
-
-    <div class="mid-cta">
-      <p class="mid-cta__lead">動画の続きは、実際の部屋で。</p>
-      <a class="btn btn--terra" href="#reserve">内見を予約する</a>
+      <section class="facilities" aria-labelledby="h-facilities">
+        <h3 class="facilities-title" id="h-facilities">部屋の設備</h3>
+        <p class="xs">タイプごとの違いは <span class="todo">[要確認]</span></p>
+        <dl class="facility-grid">
+          <div><dt>キッチン</dt><dd>対面式システムキッチン<br>IHクッキングヒーター</dd></div>
+          <div><dt>水まわり</dt><dd>浴室乾燥機・追い焚き<br>温水洗浄便座・独立洗面台</dd></div>
+          <div><dt>収納</dt><dd>ウォークインクローゼット</dd></div>
+          <div><dt>音と来客</dt><dd>高遮音床（SHAIDD55）<br>TVインターホン</dd></div>
+          <div><dt>そのほか</dt><dd>インターネット無料<br>都市ガス・バルコニー</dd></div>
+        </dl>
+      </section>
     </div>
   </section>
 
-  <!-- 5.4 中庭のある暮らし -->
-  <section id="courtyard" class="courtyard" aria-labelledby="courtyard-heading">
-    <figure class="courtyard__figure">
-      <img src="assets/img/placeholder/courtyard-bench.jpg" alt="中庭の植栽と木のベンチ（イメージ）">
-      <span class="tentative">イメージ（仮）</span>
-    </figure>
-    <div class="courtyard__text">
-      <h2 id="courtyard-heading" class="section-heading"><span class="nobr">ほどよい距離の、</span><span class="nobr">中庭。</span></h2>
-      <p>建物に囲まれた中庭には、植栽と木のベンチ。住まう人が思い思いに使える、<span class="nobr">ふれあいスペース</span>もあります。</p>
-      <p>すれ違えば会釈をするくらいの、ほどよい距離感。ひとりで過ごす時間も、誰かと話す時間も、自分で選べます。</p>
-      <p class="note">写真はイメージです。中庭・ふれあいスペースの広さや植栽は [要確認]</p>
+  <section class="section" aria-labelledby="h-common">
+    <div class="split">
+      <figure class="ph photo"><img src="assets/img/gen/courtyard.jpg" alt="中庭のウッドデッキと植栽（生成画像によるイメージ）" width="1200" height="1800" loading="lazy" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
+      <div class="split-text">
+        <h2 class="h2" id="h-common">中庭と共用部</h2>
+        <dl class="qa-list body-after-lead">
+          <div>
+            <dt class="q">中庭とふれあいスペース</dt>
+            <dd class="a">住人が使えます。広さと使い方の決まりは <span class="todo">[要確認]</span>。</dd>
+          </div>
+          <div>
+            <dt class="q">共用の設備</dt>
+            <dd class="a">オートロック、防犯カメラ、宅配ボックス、エレベーター</dd>
+          </div>
+          <div>
+            <dt class="q">駐車場</dt>
+            <dd class="a">2台可。1台は無料、2台目は月5,500円です。1戸で2台借りられるかは <span class="todo">[要確認]</span>。</dd>
+          </div>
+        </dl>
+      </div>
     </div>
   </section>
 
-  <!-- 5.5 静かさと品質 -->
-  <section id="quality" class="quality" aria-labelledby="quality-heading">
-    <h2 id="quality-heading" class="section-heading"><span class="nobr">静けさは、</span><span class="nobr">つくりから。</span></h2>
-    <p class="section-lead">積水ハウスが施工した、シャーメゾンの賃貸住宅です。暮らしの中で効いてくる性能を、はじめから備えています。</p>
-
-    <ul class="quality__list">
-      <li class="quality__item">
-        <svg class="quality__icon" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
-          <line x1="4" y1="24" x2="28" y2="24"/>
-          <path d="M11 19c1.5-2 1.5-3 3-3s1.5 1 3 3" stroke-linecap="round"/>
-          <path d="M8 15c2-3.2 2.4-4.6 5-4.6s3 1.4 5 4.6" stroke-linecap="round"/>
-          <line x1="6" y1="9" x2="22" y2="21" stroke-linecap="round"/>
-        </svg>
-        <h3>高遮音床「SHAIDD55」</h3>
-        <p>上の階の足音が伝わりにくい床です。眠る時間が昼でも夜でも、音が気になりにくい部屋に。</p>
-      </li>
-      <li class="quality__item">
-        <svg class="quality__icon" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
-          <rect x="9" y="15" width="14" height="12" rx="1.5"/>
-          <path d="M12 15v-3a4 4 0 0 1 8 0v3"/>
-          <circle cx="16" cy="20" r="1.4" fill="currentColor" stroke="none"/>
-        </svg>
-        <h3>オートロックと防犯カメラ</h3>
-        <p>来訪者の顔は TV モニター付きインターホンで確かめてから。留守が多い暮らしでも安心です。</p>
-      </li>
-      <li class="quality__item">
-        <svg class="quality__icon" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
-          <rect x="6" y="12" width="20" height="14" rx="1"/>
-          <line x1="6" y1="18" x2="26" y2="18"/>
-          <line x1="16" y1="12" x2="16" y2="26"/>
-        </svg>
-        <h3>宅配ボックス</h3>
-        <p>帰りが遅い日の荷物も、受け取っておけます。</p>
-      </li>
-      <li class="quality__item">
-        <svg class="quality__icon" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
-          <path d="M6 15a15 15 0 0 1 20 0" stroke-linecap="round"/>
-          <path d="M10 19a9.5 9.5 0 0 1 12 0" stroke-linecap="round"/>
-          <path d="M14 23a4.2 4.2 0 0 1 4 0" stroke-linecap="round"/>
-          <circle cx="16" cy="26" r="1.3" fill="currentColor" stroke="none"/>
-        </svg>
-        <h3>インターネット無料</h3>
-        <p>月々のインターネット料金はかかりません。</p>
-      </li>
-    </ul>
-
-    <div class="mid-cta">
-      <p class="mid-cta__lead">静けさは、部屋に立つと分かります。</p>
-      <a class="btn btn--terra" href="#reserve">内見を予約する</a>
+  <section class="section section--minor" id="faq" aria-labelledby="h-faq">
+    <div class="container">
+      <h2 class="h2" id="h-faq">よくある質問</h2>
+      <div class="faq body-after-lead">
+        <details>
+          <summary>保証人は必要ですか</summary>
+          <div class="ans prose"><p>保証人は要りません。保証会社の利用の有無と費用は <span class="todo">[要確認]</span>。</p></div>
+        </details>
+        <details>
+          <summary>インターネットは使えますか</summary>
+          <div class="ans prose"><p>インターネットは無料で使えます。回線の種類と速さは <span class="todo">[要確認]</span>。</p></div>
+        </details>
+      </div>
     </div>
   </section>
 
-  <!-- 5.6 周辺環境と車 -->
-  <section id="area" class="area" aria-labelledby="area-heading">
-    <h2 id="area-heading" class="section-heading"><span class="nobr">用事は、</span><span class="nobr">近くで済む。</span></h2>
-    <p class="section-lead">買い物も運動も、車で身軽に。駐車場は1台目が無料です。</p>
-
-    <figure class="area__map">
-      <svg viewBox="0 0 420 280" role="img" aria-labelledby="area-map-title">
-        <title id="area-map-title">フォルビート八橋と周辺施設の位置関係の模式図</title>
-        <!-- 道（ゆるい曲線） -->
-        <g fill="none" stroke="#4A5A46" stroke-width="1.4" stroke-linecap="round">
-          <path d="M210 140 C170 120 140 90 90 60 C 75 52 65 48 55 46"/>
-          <path d="M210 140 C255 115 275 95 300 75 C 315 63 325 58 335 55"/>
-          <path d="M210 140 C185 165 165 185 135 205 C 120 216 108 222 95 226"/>
-          <path d="M210 140 C250 160 270 178 295 198 C 308 209 318 215 328 219"/>
-        </g>
-
-        <!-- 中央: フォルビート八橋 -->
-        <g transform="translate(194,122)">
-          <rect x="0" y="10" width="32" height="26" fill="none" stroke="#4A5A46" stroke-width="1.5"/>
-          <path d="M0 10 L16 0 L32 10" fill="none" stroke="#4A5A46" stroke-width="1.5" stroke-linejoin="round"/>
-          <line x1="7" y1="18" x2="7" y2="24" stroke="#4A5A46" stroke-width="1.2"/>
-          <line x1="16" y1="18" x2="16" y2="24" stroke="#4A5A46" stroke-width="1.2"/>
-          <line x1="25" y1="18" x2="25" y2="24" stroke="#4A5A46" stroke-width="1.2"/>
-          <text x="16" y="52" text-anchor="middle" font-size="12" fill="#2E3832" font-family="'Shippori Mincho', serif" stroke="#E3E7DC" stroke-width="5" paint-order="stroke">フォルビート八橋</text>
-        </g>
-
-        <!-- 八橋運動公園（木） -->
-        <g transform="translate(24,20)">
-          <g stroke="#4A5A46" stroke-width="1.4" fill="none" stroke-linecap="round">
-            <circle cx="8" cy="18" r="7"/>
-            <circle cx="22" cy="14" r="8"/>
-            <circle cx="34" cy="20" r="6"/>
-            <line x1="22" y1="22" x2="22" y2="32"/>
-          </g>
-          <text x="20" y="48" text-anchor="middle" font-size="12" fill="#2E3832" stroke="#E3E7DC" stroke-width="5" paint-order="stroke">八橋運動公園</text>
-        </g>
-
-        <!-- 八橋パブリ（カート） -->
-        <g transform="translate(310,14)">
-          <g stroke="#4A5A46" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="0" y="10" width="26" height="18" rx="1"/>
-            <path d="M4 10 L4 2 L22 2 L22 10"/>
-            <circle cx="7" cy="30" r="2.2"/>
-            <circle cx="19" cy="30" r="2.2"/>
-          </g>
-          <text x="13" y="48" text-anchor="middle" font-size="12" fill="#2E3832" stroke="#E3E7DC" stroke-width="5" paint-order="stroke">八橋パブリ</text>
-        </g>
-
-        <!-- バス停 -->
-        <g transform="translate(74,224)">
-          <g stroke="#4A5A46" stroke-width="1.4" fill="none" stroke-linecap="round">
-            <line x1="10" y1="0" x2="10" y2="26"/>
-            <rect x="0" y="0" width="20" height="10" rx="1"/>
-          </g>
-          <text x="10" y="42" text-anchor="middle" font-size="12" fill="#2E3832" stroke="#E3E7DC" stroke-width="5" paint-order="stroke">バス停</text>
-        </g>
-
-        <!-- 秋田駅方面（矢印付きの道） -->
-        <g transform="translate(300,214)">
-          <g stroke="#4A5A46" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M0 20 L14 20 L20 4 L34 4 L40 20 L48 20"/>
-            <path d="M40 8 L54 8"/>
-            <path d="M46 4 L54 8 L46 12"/>
-          </g>
-          <text x="27" y="44" text-anchor="middle" font-size="12" fill="#2E3832" stroke="#E3E7DC" stroke-width="5" paint-order="stroke">秋田駅方面</text>
-        </g>
-      </svg>
-      <figcaption class="note">位置関係のイメージです。実際の距離・方角を示す地図ではありません。</figcaption>
-    </figure>
-
-    <dl class="area__list">
-      <div class="area__row">
-        <dt>八橋パブリ</dt>
-        <dd>スーパー、ホームセンター、飲食店が集まる商業施設。距離は [要確認]</dd>
-      </div>
-      <div class="area__row">
-        <dt>八橋運動公園</dt>
-        <dd>ソユースタジアムなどがある運動公園。距離は [要確認]</dd>
-      </div>
-      <div class="area__row">
-        <dt>秋田駅へ</dt>
-        <dd>バスで約12〜17分。最寄りのバス停と徒歩の分数は [要確認]</dd>
-      </div>
-      <div class="area__row">
-        <dt>病院へ</dt>
-        <dd>秋田赤十字病院・市立秋田総合病院までの所要時間は [要確認]</dd>
-      </div>
-      <div class="area__row">
-        <dt>秋田市役所</dt>
-        <dd>徒歩約16分（掲載情報より・[要確認]）</dd>
-      </div>
-      <div class="area__row">
-        <dt>駐車場</dt>
-        <dd><strong>2台まで可（1台目無料・2台目 月5,500円）</strong></dd>
-      </div>
-    </dl>
-  </section>
-
-  <!-- 5.7 間取りと賃料 -->
-  <section id="plans" class="plans" aria-labelledby="plans-heading">
-    <h2 id="plans-heading" class="section-heading">ふたつの間取り。</h2>
-
-    <div class="plans__grid">
-      <article class="plan">
-        <p class="plan__type">1LDK</p>
-        <div class="plan__diagram" aria-hidden="true"><span>間取り図 [要確認]</span></div>
-        <p class="plan__figure"><span class="num">45.29</span>〜<span class="num">45.90</span>㎡</p>
-        <p class="plan__rent"><span class="num">8.8</span>万円〜</p>
-        <p class="plan__fee">共益費 <span class="num">6,500</span>〜<span class="num">7,500</span>円</p>
-        <p class="plan__note">ひとり暮らしに、ゆとりのある広さ。</p>
-      </article>
-
-      <article class="plan">
-        <p class="plan__type">2LDK</p>
-        <div class="plan__diagram" aria-hidden="true"><span>間取り図 [要確認]</span></div>
-        <p class="plan__figure"><span class="num">62.65</span>㎡</p>
-        <p class="plan__rent"><span class="num">10.9</span>万円〜</p>
-        <p class="plan__fee">共益費 <span class="num">7,000</span>〜<span class="num">7,500</span>円</p>
-        <p class="plan__note">ふたり暮らしや、仕事部屋がほしい方に。</p>
-      </article>
-    </div>
-
-    <p class="plans__note note">賃料・共益費は2026年9月時点の掲載情報です。敷金・礼金・契約期間などの条件は [要確認]。空室状況は日々変わります。</p>
-    <p class="plans__link-wrap">
-      <a class="plans__link" href="https://www.ajrc.co.jp/rent_feature/result/334146" target="_blank" rel="noopener noreferrer">最新の空室・賃料を見る</a>
-      <span class="note">（外部サイトが開きます）</span>
-    </p>
-  </section>
-
-  <!-- 5.8 内見予約 -->
-  <section id="reserve" class="reserve" aria-labelledby="reserve-heading">
-    <h2 id="reserve-heading" class="section-heading"><span class="nobr">まずは、</span><span class="nobr">部屋を見に来てください。</span></h2>
-    <p class="section-lead">入力は3つだけ。ご希望の日程を確認して、折り返しご連絡します。</p>
-
-    <form id="reserve-form" class="reserve-form" novalidate>
-      <!-- 送信先未確定のため action は付けない [要確認]。プロトタイプのため実送信しない。 -->
-      <div class="field">
-        <label for="name">お名前 <span class="required">必須</span></label>
-        <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
-        <p class="field-error" id="name-error" role="alert" hidden>
-          <svg class="field-error__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 L15 14.5 L1 14.5 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><line x1="8" y1="6" x2="8" y2="10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="8" cy="12.2" r="0.9" fill="currentColor"/></svg>
-          <span class="field-error__text">お名前を入力してください。</span>
-        </p>
-      </div>
-
-      <div class="field">
-        <label for="contact">電話番号またはメールアドレス <span class="required">必須</span></label>
-        <input type="text" id="contact" name="contact" required aria-describedby="contact-error">
-        <p class="field-error" id="contact-error" role="alert" hidden>
-          <svg class="field-error__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 L15 14.5 L1 14.5 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><line x1="8" y1="6" x2="8" y2="10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="8" cy="12.2" r="0.9" fill="currentColor"/></svg>
-          <span class="field-error__text">電話番号またはメールアドレスを入力してください。</span>
-        </p>
-      </div>
-
-      <div class="field">
-        <label for="schedule">ご希望の日程 <span class="required">必須</span></label>
-        <p class="field-hint" id="schedule-hint">例: 10月4日（土）の午後、または平日の夕方</p>
-        <textarea id="schedule" name="schedule" rows="3" required aria-describedby="schedule-hint schedule-error"></textarea>
-        <p class="field-error" id="schedule-error" role="alert" hidden>
-          <svg class="field-error__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 L15 14.5 L1 14.5 Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><line x1="8" y1="6" x2="8" y2="10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="8" cy="12.2" r="0.9" fill="currentColor"/></svg>
-          <span class="field-error__text">ご希望の日程を入力してください。</span>
-        </p>
-      </div>
-
-      <button type="submit" class="btn btn--terra reserve-form__submit">内見を予約する</button>
-      <p class="reserve-form__agree">送信すると、<a href="privacy.html">プライバシーポリシー</a>に同意したものとみなします。</p>
-    </form>
-
-    <div id="reserve-complete" class="reserve-complete" role="status" tabindex="-1" hidden>
-      <h3>内見のご予約を受け付けました。</h3>
-      <p>ご希望の日程を確認して、折り返しご連絡します。（プロトタイプのため、実際には送信されていません）</p>
-    </div>
-
-    <div class="alt-contact-block">
-      <h3 class="alt-contact-block__heading">フォーム以外でも受け付けています。</h3>
-      <div class="alt-contact-list">
-        <span class="alt-contact is-pending" data-pending="tel" aria-disabled="true">電話で問い合わせる（電話番号 [要確認]）</span>
-        <!-- 確定後: <a class="alt-contact" href="tel:0188XXXXXX">電話で問い合わせる</a> -->
-        <span class="alt-contact is-pending" data-pending="line" aria-disabled="true">LINE で問い合わせる [要確認]</span>
-        <!-- 確定後: <a class="alt-contact" href="https://lin.ee/XXXX">LINE で問い合わせる</a> -->
-        <a class="alt-contact" href="https://www.ajrc.co.jp/rent_feature/result/334146" target="_blank" rel="noopener noreferrer">
-          最新の空室を見る<span class="note alt-contact__note">（外部サイトが開きます）</span>
-        </a>
-      </div>
+  <section class="section" id="reserve" aria-labelledby="h-reserve">
+    <div class="container">
+      <h2 class="h2" id="h-reserve">内見の予約</h2>
+      <p class="lead prose">連絡方法・受付時間・内見の費用は <span class="todo">[要確認]</span>。</p>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <p class="site-footer__name">フォルビート八橋</p>
-  <p>秋田県秋田市八橋本町6丁目8-14</p>
-  <p>管理会社: 株式会社秋田住宅流通センター</p>
-  <p>宅地建物取引業免許番号: [要確認]</p>
-  <p>お問い合わせ先: [要確認]</p>
-  <p><a href="privacy.html">プライバシーポリシー</a></p>
-  <p class="note note--footer">掲載の写真・間取り図はすべてイメージです。</p>
-  <p class="site-footer__copyright">&copy; フォルビート八橋</p>
+<footer class="site-footer" id="company">
+  <div class="container footer-grid">
+    <table class="data">
+      <caption>会社概要</caption>
+      <tbody>
+        <tr><th scope="row">物件の管理会社</th><td>株式会社秋田住宅流通センター</td></tr>
+        <tr><th scope="row">運営会社</th><td>会社名・所在地・宅地建物取引業免許・電話は <span class="todo">[要確認]</span></td></tr>
+      </tbody>
+    </table>
+    <nav class="footer-nav" aria-label="フッター">
+      <ul>
+        <li><a href="#rooms">間取りと賃料</a></li>
+        <li><a href="#reserve">内見の予約</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="#company">会社概要</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="container copyright xs">写真はすべて生成画像によるイメージで、実際の建物・部屋とは異なります。</p>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<a class="side-tab" href="#reserve">内見の予約方法</a>
+<div class="bottom-bar" id="bottom-bar">
+  <a class="btn btn-primary" href="#reserve">内見の予約方法を見る<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+  <button class="close" type="button" aria-label="下の予約バーを閉じる" hidden>×</button>
+</div>
+<script>
+  (function () {
+    var bar = document.getElementById('bottom-bar');
+    var btn = bar.querySelector('.close');
+    try { if (sessionStorage.getItem('hideBottomBar') === '1') { bar.hidden = true; return; } } catch (e) {}
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      bar.hidden = true;
+      try { sessionStorage.setItem('hideBottomBar', '1'); } catch (e) {}
+    });
+  })();
+</script>
 </body>
 </html>
