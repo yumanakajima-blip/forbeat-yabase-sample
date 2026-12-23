@@ -3,407 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>フォルビート八橋の間取りと賃料（試作）</title>
-<meta name="description" content="秋田市八橋本町の新築賃貸マンション、フォルビート八橋（24戸・2026年3月完成）。1LDK・2LDKの間取りと賃料、設備、駐車場、内見の予約について。※試作です。">
 <meta name="robots" content="noindex, nofollow">
+<title>Fidelis｜秋田市の不動産相談</title>
+<meta name="description" content="秋田市の不動産相談。借りる、買う、建てる、売るを、予算・場所・時期から一緒に整理します。八橋本町の賃貸マンション「フォルビート八橋」の入居者も募集しています。">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
-<style>
-
-:root {
-
-  --c-bg: #F7F3EA;
-  --c-ink: #2B2F28;
-  --c-accent: #1F4634;
-  --c-accent-hover: #1D4030;
-  --c-accent-soft: #E3E8DC;
-  --c-badge: #B49A5E;
-  --c-line: #D8D2C4;
-  --c-ink-60: #7D7D76;
-  --c-ph: #C9C3B4;
-
-  --font-head: "Shippori Mincho", "Yu Mincho", "YuMincho", serif;
-  --font-body: "Zen Kaku Gothic New", "Yu Gothic", "YuGothic", sans-serif;
-
-  --fs-xs: 13px; --fs-base: 16px; --fs-md: 20px; --fs-lg: 26px; --fs-xl: 40px;
-
-  --s4: 4px; --s8: 8px; --s16: 16px; --s24: 24px; --s40: 40px; --s72: 72px; --s120: 120px; --s168: 168px;
-
-  --section-y: var(--s168);
-  --container: 1200px;
-  --gutter: 48px;
-  --header-h: 80px;
-  --measure: 34em;
-}
-@media (min-width: 768px) and (max-width: 1295px) {
-  :root { --gutter: 72px; }
-}
-@media (max-width: 767px) {
-  :root {
-    --fs-md: 18px; --fs-lg: 22px; --fs-xl: 28px;
-    --section-y: 96px;
-    --gutter: 20px;
-    --header-h: 56px;
-  }
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
-body {
-  margin: 0;
-  background: var(--c-bg);
-  color: var(--c-ink);
-  font-family: var(--font-body);
-  font-size: var(--fs-base);
-  line-height: 1.8;
-  letter-spacing: 0.04em;
-  font-weight: 400;
-}
-h1, h2, h3 { font-family: var(--font-head); font-weight: 500; margin: 0; }
-p { margin: 0; }
-p + p { margin-top: var(--s24); }
-a { color: inherit; }
-img, svg { max-width: 100%; }
-.container { max-width: calc(var(--container) + var(--gutter) * 2); margin: 0 auto; padding: 0 var(--gutter); }
-.section { padding: var(--section-y) 0; }
-.section--minor { padding: var(--s120) 0; }
-@media (max-width: 767px) { .section--minor { padding: var(--s72) 0; } }
-.prose { max-width: var(--measure); }
-.xs { font-size: var(--fs-xs); line-height: 1.6; letter-spacing: 0.08em; }
-.num { font-feature-settings: "tnum"; letter-spacing: 0.02em; }
-.nowrap { white-space: nowrap; }
-.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }
-
-.h2 { font-size: var(--fs-lg); line-height: 1.6; letter-spacing: 0.12em; }
-.h2--multi { line-height: 2.0; }
-.h2--rule::after { content: ""; display: block; width: 40px; height: 1px; background: var(--c-ink); margin-top: var(--s16); }
-.lead { font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; margin-top: var(--s40); }
-@media (max-width: 767px) { .lead { margin-top: var(--s24); } }
-
-.ph { background: var(--c-ph); position: relative; display: flex; align-items: flex-end; justify-content: flex-end; }
-.ph-note { font-size: var(--fs-xs); line-height: 1.6; letter-spacing: 0.08em; padding: var(--s8) var(--s16); }
-.photo { margin: 0; overflow: hidden; }
-.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.photo .ph-note { position: relative; padding: var(--s4) var(--s8); background: var(--c-bg); }
-
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: var(--s8);
-  font-family: var(--font-body); font-weight: 500; letter-spacing: 0.08em; text-decoration: none;
-  border: 1px solid var(--c-accent); cursor: pointer;
-  transition: background-color .2s, color .2s;
-}
-.btn:active { transform: translateY(1px); }
-.btn-primary { height: 56px; min-width: 200px; padding: 0 32px; border-radius: 6px; background: var(--c-accent); color: var(--c-bg); font-size: var(--fs-base); }
-.btn-primary:hover { background: var(--c-accent-hover); border-color: var(--c-accent-hover); }
-.btn-secondary { height: 48px; padding: 0 24px; border-radius: 6px; background: transparent; color: var(--c-accent); font-size: var(--fs-base); }
-.btn-small { height: 40px; padding: 0 20px; border-radius: 4px; background: transparent; color: var(--c-accent); font-size: var(--fs-xs); }
-.btn-secondary:hover, .btn-small:hover { background: var(--c-accent-soft); }
-.btn:disabled, .btn[aria-disabled="true"] { opacity: .4; cursor: not-allowed; pointer-events: none; }
-.btn .arrow { width: 16px; height: 16px; flex: none; }
-
-.dummy-band { margin: 0; padding: var(--s8) var(--gutter); text-align: center; border-bottom: 1px solid var(--c-line); }
-
-.site-header { height: var(--header-h); border-bottom: 1px solid var(--c-line); }
-.site-header .container { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--s24); }
-.brand { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); letter-spacing: 0.12em; text-decoration: none; }
-.brand small { font-family: var(--font-body); font-size: var(--fs-xs); font-weight: 400; letter-spacing: 0.08em; margin-left: var(--s4); }
-.gnav ul { display: flex; gap: var(--s40); list-style: none; margin: 0; padding: 0; }
-.gnav a { text-decoration: none; letter-spacing: 0.24em; padding-bottom: var(--s4); border-bottom: 1px solid transparent; transition: border-color .2s; }
-.gnav a:hover { border-bottom-color: var(--c-accent); }
-.header-actions { display: flex; align-items: center; gap: var(--s40); }
-@media (max-width: 1023px) { .gnav ul { gap: var(--s24); } .gnav a { letter-spacing: 0.08em; } }
-@media (max-width: 767px) {
-  .site-header { height: auto; }
-  .site-header .container { height: auto; flex-direction: column; align-items: flex-start; gap: 0; padding-top: var(--s16); padding-bottom: var(--s8); }
-  .header-actions { width: 100%; }
-  .gnav ul { gap: var(--s16); flex-wrap: wrap; }
-  .gnav a { font-size: var(--fs-xs); letter-spacing: 0.08em; display: inline-block; padding: var(--s8) 0; }
-}
-
-.hero { position: relative; height: calc(100svh - var(--header-h)); min-height: 520px; }
-.hero .ph { position: absolute; inset: 0; }
-.hero-inner { position: absolute; left: 0; right: 0; top: 10%; text-align: center; padding: 0 var(--gutter); }
-.hero .photo img { object-position: 50% 0; }
-.hero .photo .ph-note { position: absolute; top: 0; right: 0; }
-.hero-copy { display: block; font-size: var(--fs-xl); line-height: 1.5; letter-spacing: 0.16em; }
-.hero-sub { display: block; font-family: var(--font-body); font-weight: 400; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; margin-top: var(--s24); }
-.hero-asof { margin-top: var(--s8); }
-.hero .btn-primary { margin-top: var(--s40); }
-
-.split { display: grid; grid-template-columns: 33.333% 1fr; }
-.split .ph { min-height: 640px; }
-.split-text { padding-left: calc(48vw - 33.333vw); padding-right: var(--gutter); padding-top: 160px; }
-.split-text > * { max-width: 560px; }
-@media (max-width: 767px) {
-  .split { grid-template-columns: 1fr; }
-  .split .ph { min-height: 0; aspect-ratio: 3 / 2; }
-  .split-text { padding: var(--s40) var(--gutter) 0; }
-}
-.qa-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--c-line); }
-.qa-list li, .qa-list > div { padding: var(--s24) 0; border-bottom: 1px solid var(--c-line); }
-.qa-list dd { margin: 0; }
-.qa-list .q { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; }
-.qa-list .a { margin-top: var(--s8); }
-
-.wide-card { display: flex; align-items: center; justify-content: space-between; gap: var(--s24); max-width: 450px; min-height: 80px; margin-top: var(--s72); padding: var(--s16) var(--s24); border: 1px solid var(--c-ink-60); border-radius: 4px; text-decoration: none; transition: background-color .2s; }
-.wide-card:hover { background: var(--c-accent-soft); }
-.wide-card .t { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; display: block; }
-.wide-card .arrow { width: 20px; height: 20px; flex: none; color: var(--c-accent); }
-
-.rooms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; list-style: none; margin: 0; padding: 0; }
-@media (max-width: 767px) { .rooms-grid { grid-template-columns: 1fr; } }
-.room-card { border: 1px solid var(--c-line); display: flex; flex-direction: column; }
-.room-card .plan { margin: 0; aspect-ratio: 3 / 2; display: flex; flex-direction: column; justify-content: center; padding: var(--s24) var(--s40); border-bottom: 1px solid var(--c-line); }
-.room-card .plan svg { display: block; width: 100%; height: auto; color: var(--c-ink); }
-.room-card .plan text { font-family: var(--font-body); }
-.plan-note { margin-top: var(--s16); }
-.facilities { margin-top: var(--s120); }
-.facilities-title { font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; }
-.facility-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s24); margin: var(--s24) 0 0; }
-.facility-grid dt { font-size: var(--fs-xs); letter-spacing: 0.08em; padding-bottom: var(--s8); border-bottom: 1px solid var(--c-ink); }
-.facility-grid dd { margin: var(--s8) 0 0; }
-@media (max-width: 1023px) { .facility-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 479px) { .facility-grid { grid-template-columns: 1fr; gap: var(--s16); } }
-@media (max-width: 1023px) { .room-card .plan { padding: var(--s16) var(--s8); } }
-.room-ph { aspect-ratio: 3 / 2; border-bottom: 1px solid var(--c-line); }
-.room-body { padding: 32px; display: flex; flex-direction: column; gap: var(--s8); flex: 1; }
-.tags { display: flex; flex-wrap: wrap; gap: var(--s8); list-style: none; margin: 0; padding: 0; }
-.tag { display: inline-flex; align-items: center; height: 24px; padding: 0 var(--s8); border: 1px solid var(--c-ink-60); border-radius: 4px; font-size: var(--fs-xs); line-height: 1; letter-spacing: 0.08em; }
-.room-name { font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; margin-top: var(--s8); }
-.price { font-family: var(--font-body); }
-.price { line-height: 1.6; }
-.price .n { font-size: var(--fs-lg); letter-spacing: 0.02em; }
-.price .u { font-size: var(--fs-xs); letter-spacing: 0.08em; margin-left: 2px; }
-.terms { display: grid; grid-template-columns: auto 1fr; gap: var(--s4) var(--s16); margin: var(--s8) 0 0; }
-.terms dt, .terms dd { margin: 0; }
-
-@media (min-width: 768px) {
-  .room-card:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; }
-  .room-card:last-child:nth-child(odd) .plan { flex: 0 0 50%; border-bottom: 0; border-right: 1px solid var(--c-line); }
-}
-
-.data { width: 100%; border-collapse: collapse; }
-.data caption { text-align: left; font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; padding-bottom: var(--s16); }
-.data th, .data td { text-align: left; vertical-align: top; padding: var(--s16) var(--s16) var(--s16) 0; border-bottom: 1px solid var(--c-line); }
-.data thead th { border-bottom-color: var(--c-ink); }
-.data tbody th { font-weight: 500; width: 11em; }
-.building + .rooms-grid { margin-top: var(--s72); }
-.building { max-width: 760px; }
-@media (max-width: 767px) { .data tbody th { width: 7em; } .building + .rooms-grid { margin-top: var(--s40); } }
-
-.faq { border-top: 1px solid var(--c-line); max-width: 760px; }
-.faq details { border-bottom: 1px solid var(--c-line); }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--s16); padding: var(--s24) 0; font-family: var(--font-head); font-weight: 500; font-size: var(--fs-md); line-height: 1.7; letter-spacing: 0.08em; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "＋"; font-family: var(--font-body); flex: none; }
-.faq details[open] summary::after { content: "－"; }
-.faq .ans { padding: 0 0 var(--s24); }
-
-.site-footer { border-top: 1px solid var(--c-line); padding: var(--s120) 0 var(--s72); }
-.footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s72); }
-.footer-nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s16); }
-.footer-nav a { letter-spacing: 0.24em; text-decoration: none; }
-.footer-nav a:hover { text-decoration: underline; }
-.copyright { margin-top: var(--s72); }
-@media (max-width: 767px) { .footer-grid { grid-template-columns: 1fr; gap: var(--s40); } .site-footer { padding-bottom: calc(var(--s72) + 64px); } }
-
-.body-after-lead { margin-top: var(--s72); }
-@media (max-width: 767px) { .body-after-lead { margin-top: var(--s40); } }
-.room-body p + p { margin-top: 0; }
-
-.side-tab { position: fixed; right: 0; top: 30%; width: 56px; height: 320px; display: flex; align-items: center; justify-content: center; background: var(--c-accent); color: var(--c-bg); text-decoration: none; writing-mode: vertical-rl; font-weight: 500; font-size: var(--fs-base); letter-spacing: 0.12em; border-radius: 6px 0 0 6px; transition: background-color .2s; z-index: 10; }
-.side-tab:hover { background: var(--c-accent-hover); }
-.side-tab:active { transform: translateY(1px); }
-
-.bottom-bar { display: none; }
-@media (max-width: 767px) {
-  .side-tab { display: none; }
-  .bottom-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; height: 64px; padding: 7px var(--gutter); gap: var(--s8); background: var(--c-bg); border-top: 1px solid var(--c-line); z-index: 10; }
-  .bottom-bar[hidden] { display: none; }
-  .bottom-bar .btn-primary { flex: 1; height: 48px; min-width: 0; }
-  .bottom-bar .close { width: 48px; height: 48px; padding: 0; border-radius: 4px; background: transparent; color: var(--c-accent); border: 1px solid var(--c-ink-60); font-size: var(--fs-md); cursor: pointer; }
-  .bottom-bar .close:hover { background: var(--c-accent-soft); }
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sacramento&family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-
-<p class="dummy-band xs" role="note">これは確認用の試作です。物件の情報は2026年9月時点の掲載情報をもとにしており、確認中の項目を含みます。</p>
-
+<body class="page-index">
+<a class="skip" href="#main">本文へ移る</a>
+<p class="draft">確認用の初稿です。社名は仮で、物件の写真は生成画像です。</p>
 <header class="site-header">
-  <div class="container">
-    <a class="brand" href="#top">フォルビート八橋<small>（試作）</small></a>
-    <div class="header-actions">
-      <nav class="gnav" aria-label="サイト内">
-        <ul>
-          <li><a href="#rooms">間取りと賃料</a></li>
-          <li><a href="#reserve">内見の予約</a></li>
-          <li><a href="#faq">よくある質問</a></li>
-          <li><a href="#company">会社概要</a></li>
-        </ul>
-      </nav>
+  <a class="logo" href="index.html" aria-label="Fidelis ホーム">
+    <svg class="logo-roof" viewBox="0 0 48 16" aria-hidden="true"><path d="M2 14 24 2l22 12"/></svg>
+    <span class="logo-name">Fidelis</span>
+  </a>
+  <p class="logo-tag">秋田市の不動産相談</p>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav">メニュー</button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー"><ul><li><a href="forbeat-yabase.html">物件情報</a></li><li><a href="services.html">サービス</a></li><li><a href="akita.html">秋田の暮らし</a></li><li><a href="about.html">私たちについて</a></li></ul></nav>
+  <a class="btn btn-primary header-cta" href="contact.html">相談する</a>
+</header>
+<main id="main">
+<section class="hero">
+  <figure class="hero-photo">
+    <img src="assets/img/akita-river.webp" width="1920" height="1280" alt="秋田市の中心部を流れる旭川と三丁目橋。右手に柳が下がっている" fetchpriority="high">
+    <figcaption>秋田市の旭川（あさひかわ）</figcaption>
+  </figure>
+  <div class="hero-panel">
+    <h1 class="tate">住まいを決める前に、<br>相談できます。</h1>
+    <div class="hero-side">
+      <p>秋田で部屋や家を探す方、いまの家を手放したい方の相談を受けます。</p>
+      <a class="btn btn-primary" href="contact.html">相談する</a>
+      <a class="hero-link" href="forbeat-yabase.html">募集中の物件を見る</a>
     </div>
   </div>
-</header>
+</section>
 
-<main id="top">
-
-  <section class="hero" aria-labelledby="hero-title">
-    <figure class="ph photo"><img src="assets/img/gen/exterior-aerial.jpg" alt="斜め上から見た、中庭のある3階建ての建物（生成画像によるイメージ）" width="2400" height="1350" loading="eager" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
-    <div class="hero-inner">
-      <h1 id="hero-title">
-        <span class="hero-copy"><span class="nowrap">八橋本町の、</span><span class="nowrap">新築24戸</span></span>
-        <span class="hero-sub">フォルビート八橋・<span class="nowrap">秋田市</span></span>
-      </h1>
-      <a class="btn btn-primary" href="#rooms">間取りと賃料を見る<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+<section class="section feature">
+  <figure class="feature-photo">
+    <img src="assets/img/fy-exterior.webp" width="2000" height="1125" alt="斜め上から見た3階建てのマンション。二つの棟の間に中庭がある（生成画像）" loading="lazy">
+    <figcaption>生成画像によるイメージ</figcaption>
+  </figure>
+  <div class="feature-text">
+    <h2 class="h2">募集中の物件</h2>
+    <h3 class="feature-name">フォルビート八橋</h3>
+    <p>秋田市八橋本町にある、中庭つきの新築賃貸マンションです。</p>
+    <div data-until="2026-12-31">
+      <p class="feature-price">1LDK <span class="num">84,000〜88,000</span>円／月</p>
+      <p>共益費 6,500〜7,500円／月、<span class="nb">敷金・礼金は各1か月分。</span>2026年12月31日までに入居する場合の金額です。</p>
     </div>
-  </section>
+    <p data-after="2026-12-31" hidden>1LDKの家賃は、お問い合わせください。</p>
+    <a class="btn btn-secondary" href="forbeat-yabase.html">部屋と費用を見る</a>
+  </div>
+</section>
 
-  <section class="section" id="rooms" aria-labelledby="h-rooms">
-    <div class="container">
-      <h2 class="h2 h2--rule" id="h-rooms">間取りと賃料</h2>
-      <p class="lead prose">1LDKと2LDKの2タイプです。金額は月額で、2026年9月時点の掲載情報です <span class="todo">[要確認]</span>。</p>
+<section class="section section-soft">
+  <div class="wrap">
+    <h2 class="h2">相談できること</h2>
+    <ul class="verbs">
+      <li><a href="services.html#rent"><span class="tate verb">借りる</span><span class="verb-text">毎月の総額と初期費用を計算して、部屋を比べます。</span></a></li>
+      <li><a href="services.html#buy"><span class="tate verb">買う</span><span class="verb-text">新築と中古を、修繕費まで含めて比べます。</span></a></li>
+      <li><a href="services.html#build"><span class="tate verb">建てる</span><span class="verb-text">土地と建物の予算をまとめて考えます。</span></a></li>
+      <li><a href="services.html#sell"><span class="tate verb">売る</span><span class="verb-text">貸す場合、持ち続ける場合とも比べます。</span></a></li>
+    </ul>
+  </div>
+</section>
 
-      <table class="data building body-after-lead">
-        <caption>建物と立地</caption>
-        <tbody>
-          <tr><th scope="row">所在地</th><td>秋田県秋田市八橋本町6丁目8-14</td></tr>
-          <tr><th scope="row">交通</th><td>秋田駅までバス約12〜17分 <span class="todo">[要確認]</span></td></tr>
-          <tr><th scope="row">周辺</th><td>八橋パブリ（スーパー・ホームセンター・飲食店）、八橋運動公園が近い。歯科医療専門学校まで徒歩約3分、市役所まで徒歩約16分、官公庁まで徒歩約20分</td></tr>
-          <tr><th scope="row">構造・階数</th><td>3階建て。構造は <span class="todo">[要確認]</span></td></tr>
-          <tr><th scope="row">総戸数</th><td class="num">24戸</td></tr>
-          <tr><th scope="row">施工</th><td>積水ハウス（シャーメゾン）</td></tr>
-          <tr><th scope="row">完成</th><td class="num">2026年3月（新築）</td></tr>
-          <tr><th scope="row">管理会社</th><td>株式会社秋田住宅流通センター</td></tr>
-        </tbody>
-      </table>
-
-      <ul class="rooms-grid">
-        <li class="room-card" id="type-1ldk">
-          <figure class="ph room-ph photo"><img src="assets/img/gen/room-1ldk.jpg" alt="1LDKのリビング（生成画像によるイメージ）" width="1600" height="1067" loading="lazy" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
-          <div class="room-body">
-            <h3 class="room-name">1LDK</h3>
-            <p>45.29〜45.90㎡</p>
-            <p class="price"><span class="n num">88,000〜98,000</span><span class="u">円／月</span><span class="xs">　＋共益費 6,500〜7,500円</span></p>
-          </div>
-        </li>
-        <li class="room-card" id="type-2ldk">
-          <figure class="ph room-ph photo"><img src="assets/img/gen/room-2ldk.jpg" alt="2LDKのリビングと対面式キッチン（生成画像によるイメージ）" width="1600" height="1067" loading="lazy" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
-          <div class="room-body">
-            <h3 class="room-name">2LDK</h3>
-            <p>62.65㎡</p>
-            <p class="price"><span class="n num">109,000〜111,000</span><span class="u">円／月</span><span class="xs">　＋共益費 7,000〜7,500円</span></p>
-          </div>
-        </li>
-      </ul>
-      <dl class="terms plan-note xs">
-        <dt>敷金／礼金</dt><dd>1か月／2か月 <span class="todo">[要確認]</span></dd>
-        <dt>契約</dt><dd>普通借家・24か月 <span class="todo">[要確認]</span></dd>
-        <dt>空室</dt><dd>日によって変わるため、<a href="https://www.ajrc.co.jp/rent_feature/result/334146" rel="noopener">管理会社の空室一覧</a>（外部サイト）で確かめてください</dd>
-      </dl>
-
-      <section class="facilities" aria-labelledby="h-facilities">
-        <h3 class="facilities-title" id="h-facilities">部屋の設備</h3>
-        <p class="xs">タイプごとの違いは <span class="todo">[要確認]</span></p>
-        <dl class="facility-grid">
-          <div><dt>キッチン</dt><dd>対面式システムキッチン<br>IHクッキングヒーター</dd></div>
-          <div><dt>水まわり</dt><dd>浴室乾燥機・追い焚き<br>温水洗浄便座・独立洗面台</dd></div>
-          <div><dt>収納</dt><dd>ウォークインクローゼット</dd></div>
-          <div><dt>音と来客</dt><dd>高遮音床（SHAIDD55）<br>TVインターホン</dd></div>
-          <div><dt>そのほか</dt><dd>インターネット無料<br>都市ガス・バルコニー</dd></div>
-        </dl>
-      </section>
+<section class="section">
+  <div class="wrap split">
+    <h2 class="h2">よくある質問</h2>
+    <div class="qa">
+      <details open>
+        <summary>何から始めればいいですか</summary>
+        <div><p>入居したい時期、毎月払える金額、毎日通う場所の三つを先に決めます。この三つがあると、見る地域と建物を絞れます。</p></div>
+      </details>
+      <details>
+        <summary>賃貸と購入、どちらがいいですか</summary>
+        <div><p>同じ場所に何年住むかで考えます。転勤や家族の予定で年数が読めないなら、動きやすい賃貸が合います。長く住む場所が決まっているなら、購入も候補に入れます。</p><p>金額は総額で比べます。購入は諸費用・税金・修繕費まで、賃貸は更新料まで足します。</p></div>
+      </details>
+      <details>
+        <summary>家を建てるなら、土地から探すべきですか</summary>
+        <div><p>土地と建物の予算を、先に一つにまとめます。土地だけを先に買うと、建物に回すお金が足りなくなることがあります。</p></div>
+      </details>
+      <details>
+        <summary>契約の前に、考える時間はありますか</summary>
+        <div><p>あります。契約の前には、宅地建物取引士が重要事項を説明することが法律で決められています。説明の書面を先に渡してもらうよう頼むと、読む時間を取れます。</p></div>
+      </details>
+      <details>
+        <summary>希望がまとまっていなくても相談できますか</summary>
+        <div><p>できます。いまの住まいで困っていることを教えてください。「洗濯物が乾かない」なら浴室乾燥機のある部屋、「上の階の足音が気になる」なら最上階、というように条件へ置き換えます。</p></div>
+      </details>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section" aria-labelledby="h-common">
-    <div class="split">
-      <figure class="ph photo"><img src="assets/img/gen/courtyard.jpg" alt="中庭のウッドデッキと植栽（生成画像によるイメージ）" width="1200" height="1800" loading="lazy" decoding="async"><figcaption class="ph-note">生成画像によるイメージ</figcaption></figure>
-      <div class="split-text">
-        <h2 class="h2" id="h-common">中庭と共用部</h2>
-        <dl class="qa-list body-after-lead">
-          <div>
-            <dt class="q">中庭とふれあいスペース</dt>
-            <dd class="a">住人が使えます。広さと使い方の決まりは <span class="todo">[要確認]</span>。</dd>
-          </div>
-          <div>
-            <dt class="q">共用の設備</dt>
-            <dd class="a">オートロック、防犯カメラ、宅配ボックス、エレベーター</dd>
-          </div>
-          <div>
-            <dt class="q">駐車場</dt>
-            <dd class="a">2台可。1台は無料、2台目は月5,500円です。1戸で2台借りられるかは <span class="todo">[要確認]</span>。</dd>
-          </div>
-        </dl>
-      </div>
-    </div>
-  </section>
+<section class="section pair">
+  <div class="wrap pair-grid">
+    <a class="entry" href="akita.html">
+      <img src="assets/img/senshu-park.webp" width="1600" height="900" alt="千秋公園の胡月池。白いツツジと藤棚" loading="lazy">
+      <h2 class="h3">秋田の暮らし</h2>
+      <p>冬の日照と雪、内見で確かめること、八橋のまわりの施設</p>
+    </a>
+    <a class="entry entry-low" href="about.html">
+      <img src="assets/img/akita-station.webp" width="1600" height="1067" alt="秋田駅西口のバスターミナルと街並み" loading="lazy">
+      <h2 class="h3">私たちについて</h2>
+      <p>相談の進め方と会社概要</p>
+    </a>
+  </div>
+</section>
 
-  <section class="section section--minor" id="faq" aria-labelledby="h-faq">
-    <div class="container">
-      <h2 class="h2" id="h-faq">よくある質問</h2>
-      <div class="faq body-after-lead">
-        <details>
-          <summary>保証人は必要ですか</summary>
-          <div class="ans prose"><p>保証人は要りません。保証会社の利用の有無と費用は <span class="todo">[要確認]</span>。</p></div>
-        </details>
-        <details>
-          <summary>インターネットは使えますか</summary>
-          <div class="ans prose"><p>インターネットは無料で使えます。回線の種類と速さは <span class="todo">[要確認]</span>。</p></div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="reserve" aria-labelledby="h-reserve">
-    <div class="container">
-      <h2 class="h2" id="h-reserve">内見の予約</h2>
-      <p class="lead prose">連絡方法・受付時間・内見の費用は <span class="todo">[要確認]</span>。</p>
-    </div>
-  </section>
+<section class="closing">
+  <div class="wrap closing-in">
+    <h2 class="h2">住まいの相談</h2>
+    <a class="btn btn-light" href="contact.html">相談する</a>
+  </div>
+</section>
 
 </main>
-
-<footer class="site-footer" id="company">
-  <div class="container footer-grid">
-    <table class="data">
-      <caption>会社概要</caption>
-      <tbody>
-        <tr><th scope="row">物件の管理会社</th><td>株式会社秋田住宅流通センター</td></tr>
-        <tr><th scope="row">運営会社</th><td>会社名・所在地・宅地建物取引業免許・電話は <span class="todo">[要確認]</span></td></tr>
-      </tbody>
-    </table>
-    <nav class="footer-nav" aria-label="フッター">
-      <ul>
-        <li><a href="#rooms">間取りと賃料</a></li>
-        <li><a href="#reserve">内見の予約</a></li>
-        <li><a href="#faq">よくある質問</a></li>
-        <li><a href="#company">会社概要</a></li>
-      </ul>
-    </nav>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html" aria-label="Fidelis ホーム">
+        <svg class="logo-roof" viewBox="0 0 48 16" aria-hidden="true"><path d="M2 14 24 2l22 12"/></svg>
+        <span class="logo-name">Fidelis</span>
+      </a>
+      <p class="xs">秋田市の不動産相談</p>
+    </div>
+    <nav aria-label="フッター"><ul><li><a href="forbeat-yabase.html">物件情報</a></li><li><a href="services.html">サービス</a></li><li><a href="akita.html">秋田の暮らし</a></li><li><a href="about.html">私たちについて</a></li><li><a href="contact.html">相談・内見の申し込み</a></li><li><a href="privacy.html">個人情報の扱い</a></li><li><a href="credits.html">写真について</a></li></ul></nav>
   </div>
-  <p class="container copyright xs">写真はすべて生成画像によるイメージで、実際の建物・部屋とは異なります。</p>
 </footer>
-
-<a class="side-tab" href="#reserve">内見の予約方法</a>
-<div class="bottom-bar" id="bottom-bar">
-  <a class="btn btn-primary" href="#reserve">内見の予約方法を見る<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-  <button class="close" type="button" aria-label="下の予約バーを閉じる" hidden>×</button>
-</div>
-<script>
-  (function () {
-    var bar = document.getElementById('bottom-bar');
-    var btn = bar.querySelector('.close');
-    try { if (sessionStorage.getItem('hideBottomBar') === '1') { bar.hidden = true; return; } } catch (e) {}
-    btn.hidden = false;
-    btn.addEventListener('click', function () {
-      bar.hidden = true;
-      try { sessionStorage.setItem('hideBottomBar', '1'); } catch (e) {}
-    });
-  })();
-</script>
+<a class="side-tab" href="contact.html">相談する</a>
+<div class="bottom-bar"><a class="btn btn-primary" href="contact.html">相談する</a></div>
+<script src="assets/main.js"></script>
 </body>
 </html>

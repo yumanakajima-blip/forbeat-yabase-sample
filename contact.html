@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>相談・内見の申し込み｜Fidelis</title>
+<meta name="description" content="住まいの相談と、フォルビート八橋の内見の申し込みを受け付けるページです。">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sacramento&family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-contact">
+<a class="skip" href="#main">本文へ移る</a>
+<p class="draft">確認用の初稿です。社名は仮で、物件の写真は生成画像です。</p>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Fidelis ホーム">
+    <svg class="logo-roof" viewBox="0 0 48 16" aria-hidden="true"><path d="M2 14 24 2l22 12"/></svg>
+    <span class="logo-name">Fidelis</span>
+  </a>
+  <p class="logo-tag">秋田市の不動産相談</p>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav">メニュー</button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー"><ul><li><a href="forbeat-yabase.html">物件情報</a></li><li><a href="services.html">サービス</a></li><li><a href="akita.html">秋田の暮らし</a></li><li><a href="about.html">私たちについて</a></li></ul></nav>
+  <a class="btn btn-primary header-cta" href="contact.html">相談する</a>
+</header>
+<main id="main">
+<div class="wrap contact">
+  <div class="contact-head">
+    <h1 class="h1">相談・内見の申し込み</h1>
+    <dl class="equip">
+      <div><dt>電話</dt><dd><span class="todo">要確認</span></dd></div>
+      <div><dt>受付時間</dt><dd><span class="todo">要確認</span></dd></div>
+      <div><dt>相談の料金</dt><dd><span class="todo">要確認</span></dd></div>
+    </dl>
+  </div>
+  <form class="form" id="contact-form" data-endpoint="" method="post" novalidate>
+    <fieldset class="kinds">
+      <legend>ご用件</legend>
+      <label><input type="radio" name="kind" value="consult" checked><span>住まいの相談</span></label>
+      <label><input type="radio" name="kind" value="viewing"><span>フォルビート八橋の内見</span></label>
+      <label><input type="radio" name="kind" value="vacancy"><span>空室・家賃の問い合わせ</span></label>
+    </fieldset>
+    <div class="field">
+      <label for="f-name">お名前（必須）</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+      <p class="err" id="e-name" role="alert" hidden>お名前を入力してください。</p>
+    </div>
+    <div class="field">
+      <label for="f-contact">電話番号かメールアドレス（必須）</label>
+      <input id="f-contact" name="contact" type="text" autocomplete="email" required aria-describedby="e-contact">
+      <p class="err" id="e-contact" role="alert" data-empty="電話番号かメールアドレスを入力してください。" data-format="電話番号は市外局番から、メールアドレスは@を含めて入力してください。" hidden></p>
+    </div>
+    <div class="field" data-for="consult vacancy">
+      <label for="f-body">相談したいこと、聞きたいこと</label>
+      <textarea id="f-body" name="body" rows="5" aria-describedby="h-body"></textarea>
+      <p class="hint" id="h-body">例：3月末に秋田へ引っ越します。駐車場つきの部屋を探しています。</p>
+    </div>
+    <div class="field" data-for="viewing">
+      <label for="f-date">入居したい時期と、内見の希望日</label>
+      <textarea id="f-date" name="date" rows="3" aria-describedby="h-date"></textarea>
+      <p class="hint" id="h-date">例：3月末に入居。内見は土曜の午前。日時は返信で決めます。</p>
+    </div>
+    <div>
+      <button class="btn btn-primary" type="submit" disabled data-label-consult="相談を送る" data-label-viewing="内見の希望を送る" data-label-vacancy="問い合わせを送る">相談を送る</button>
+      <p class="xs form-privacy"><a href="privacy.html">個人情報の扱い</a></p>
+    </div>
+    <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
+    <noscript><p class="form-status">お使いのブラウザーの設定では、このフォームを送れません。別のブラウザーでお試しください。</p></noscript>
+  </form>
+  <div class="done" id="form-done" tabindex="-1" hidden>
+    <h2 class="h2" id="done-title"></h2>
+    <p id="done-text"></p>
+    <a class="btn btn-secondary" href="index.html">ホームへ戻る</a>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html" aria-label="Fidelis ホーム">
+        <svg class="logo-roof" viewBox="0 0 48 16" aria-hidden="true"><path d="M2 14 24 2l22 12"/></svg>
+        <span class="logo-name">Fidelis</span>
+      </a>
+      <p class="xs">秋田市の不動産相談</p>
+    </div>
+    <nav aria-label="フッター"><ul><li><a href="forbeat-yabase.html">物件情報</a></li><li><a href="services.html">サービス</a></li><li><a href="akita.html">秋田の暮らし</a></li><li><a href="about.html">私たちについて</a></li><li><a href="contact.html">相談・内見の申し込み</a></li><li><a href="privacy.html">個人情報の扱い</a></li><li><a href="credits.html">写真について</a></li></ul></nav>
+  </div>
+</footer>
+<a class="side-tab" href="contact.html">相談する</a>
+<div class="bottom-bar"><a class="btn btn-primary" href="contact.html">相談する</a></div>
+<script src="assets/main.js"></script>
+</body>
+</html>
