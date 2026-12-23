@@ -59,8 +59,7 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
 
 .site-header { position: relative; display: flex; align-items: center; min-height: var(--head); padding-inline: var(--inset); z-index: 20; background: var(--bg); }
 .logo { display: inline-block; position: relative; color: var(--accent); text-decoration: none; line-height: 1; padding: 14px 4px 4px 0; }
-.logo-roof { position: absolute; top: 6px; left: 34%; width: 40px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.logo-name { font-family: "Sacramento", cursive; font-size: 36px; letter-spacing: .01em; }
+.logo-name { font-family: var(--mincho); font-size: 20px; letter-spacing: .02em; white-space: nowrap; }
 .logo-tag { font-size: 12px; line-height: 1.4; margin-left: 12px; padding-top: 8px; }
 .menu-btn { display: none; }
 .gnav a { color: var(--ink); text-decoration: none; }
@@ -81,8 +80,7 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
   .gnav li { border: 0; }
   .gnav a { white-space: nowrap; letter-spacing: .08em; font-size: 15px; }
   .header-cta { display: inline-flex; min-height: 44px; min-width: 0; padding: 8px 24px; font-size: 15px; margin-left: 12px; white-space: nowrap; }
-  .logo-name { font-size: 42px; }
-  .logo-roof { width: 46px; }
+  .logo-name { font-size: 24px; }
 }
 @media (min-width: 1240px) { .logo-tag { font-size: var(--xs); margin-left: 0; } }
 
