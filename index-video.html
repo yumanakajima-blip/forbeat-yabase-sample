@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="page-index">
+<body class="page-index top-video">
 <a class="skip" href="#main">本文へ移る</a>
 <div class="draft"><p>確認用の初稿です。社名は未定で、物件の写真は生成画像です。</p><nav class="versions" aria-label="写真版と動画版の切り替え"><a href="index.html">写真版</a><a href="index-video.html" aria-current="page">動画版</a></nav></div>
 <header class="site-header">
@@ -27,7 +27,10 @@
 <main id="main">
 <section class="hero">
   <figure class="hero-photo hero-video">
-    <video id="top-ride" src="assets/video/top-ride.mp4" poster="assets/video/top-ride.webp" width="1024" height="576" muted loop playsinline preload="none" aria-label="秋田駅から旭川、八橋運動公園へ、レールの上を進む動画"></video>
+    <video id="top-ride" poster="assets/video/top-ride.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="秋田駅から旭川、八橋運動公園へ、レールの上を進む動画">
+      <source src="assets/video/top-ride-sp.mp4" type="video/mp4" media="(max-width: 899px) and (orientation: portrait)">
+      <source src="assets/video/top-ride.mp4" type="video/mp4">
+    </video>
     <figcaption>AIで作成した演出です。<span class="nb">実際の風景とは異なります</span></figcaption>
     <button class="video-stop" type="button" aria-controls="top-ride" hidden>動画を止める</button>
   </figure>

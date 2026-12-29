@@ -30,8 +30,7 @@
   var ride = document.getElementById('top-ride');
   if (ride) {
     var stopBtn = document.querySelector('.video-stop');
-    var saving = navigator.connection && navigator.connection.saveData;
-    var wanted = !saving && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var wanted = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var showing = true;
     var update = function () {
       stopBtn.textContent = wanted ? '動画を止める' : '動画を再生する';
@@ -43,7 +42,8 @@
     stopBtn.addEventListener('click', function () { wanted = !wanted; update(); });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (entries) { showing = entries[entries.length - 1].isIntersecting; update(); }).observe(ride);
-    } else { update(); }
+    }
+    update();
   }
 
   var form = document.getElementById('contact-form');

@@ -95,8 +95,7 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
 .hero { position: relative; }
 .hero-photo img { height: 38svh; min-height: 240px; object-fit: cover; object-position: 30% 40%; }
 .hero-photo figcaption { position: absolute; right: var(--inset); top: 0; background: var(--bg); padding: 4px 12px; }
-.hero-video video { display: block; width: 100%; height: 38svh; min-height: 240px; object-fit: cover; object-position: 78% 100%; background: var(--soft); }
-.video-stop { position: absolute; right: var(--inset); top: 37px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 4px; background: var(--bg); color: var(--accent); font: 500 var(--xs)/1.4 var(--gothic); cursor: pointer; }
+.video-stop { position: absolute; right: var(--inset); top: calc(var(--head) + 37px); min-height: 44px; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 4px; background: var(--bg); color: var(--accent); font: 500 var(--xs)/1.4 var(--gothic); cursor: pointer; }
 .video-stop:hover { background: var(--soft); }
 .hero-panel { position: relative; background: var(--bg); margin: 0; padding: 32px var(--pad) 0; display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 20px; }
 .hero h1 { font-size: var(--display); line-height: 1.6; letter-spacing: .06em; white-space: nowrap; flex: none; margin: 0; }
@@ -106,12 +105,42 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
 .hero-link { display: inline-block; margin-top: 8px; padding: 10px 0; }
 @media (min-width: 900px) {
   .hero-photo img { height: calc(100svh - var(--head) - var(--strip)); min-height: 560px; max-height: 860px; object-position: 50% 45%; }
-  .hero-video video { height: calc(100svh - var(--head) - var(--strip)); min-height: 560px; max-height: 860px; object-position: 50% 100%; }
-  .video-stop { top: auto; bottom: 24px; }
   .hero-panel { position: absolute; left: var(--inset); bottom: -40px; margin: 0; width: 520px; padding: 52px 56px 64px 48px; }
   .hero-side { max-width: 230px; }
   .hero-side .btn { margin-top: 28px; min-width: 200px; }
   .hero + .section { padding-top: calc(var(--sec) + 24px); }
+}
+
+.top-video { --strip: 50px; --bar: 65px; }
+.top-video:has(.versions) { --strip: 94px; }
+@media (min-width: 400px) { .top-video { --strip: 32px; } .top-video:has(.versions) { --strip: 76px; } }
+@media (max-width: 389px) { .top-video .site-header .logo-tag { display: none; } }
+.hero-video video { display: block; width: 100%; height: calc(100svh - var(--strip) - var(--bar)); min-height: 500px; object-fit: cover; object-position: 50% 100%; background: var(--ink); }
+.top-video .hero-video figcaption { top: var(--head); }
+.top-video .hero h1 { position: absolute; left: var(--inset); top: calc(var(--head) + 56px); background: var(--bg); padding: 16px 8px; }
+@media (max-width: 359px) { .top-video .video-stop { top: calc(var(--head) + 58px); } }
+.top-video .hero-panel { position: static; padding-top: 32px; }
+.top-video .hero-side { align-self: auto; max-width: none; width: 100%; }
+.top-video .hero-link { display: block; width: fit-content; }
+.js .top-video .site-header { background: rgb(43 47 40 / .72); color: var(--bg); }
+.js .top-video .site-header :focus-visible { outline-color: var(--bg); }
+.js .top-video .site-header .logo { color: var(--bg); }
+.js .top-video .menu-btn { color: var(--bg); border-color: var(--bg); }
+.js .top-video .gnav { color: var(--ink); }
+.js .top-video .hero { margin-top: calc(var(--head) * -1); }
+@media (min-width: 900px) {
+  .top-video, .top-video:has(.versions) { --strip: 32px; --bar: 0px; }
+  .hero-video video { min-height: 560px; }
+  .video-stop { top: auto; bottom: 24px; }
+  .js .top-video .gnav { background: none; }
+  .js .top-video .gnav a { color: var(--bg); }
+  .js .top-video .gnav a:hover { text-decoration-color: var(--bg); }
+  .top-video .hero h1 { top: calc(var(--head) + 56px); padding: 32px 12px; }
+  .top-video .hero-panel { width: auto; padding: 48px var(--inset) 0; }
+  .top-video .hero-side { display: flex; align-items: center; gap: 32px; width: 100%; }
+  .top-video .hero-side p { margin-right: auto; }
+  .top-video .hero-side .btn { margin-top: 0; }
+  .top-video .hero-link { margin-top: 0; }
 }
 
 .split { display: grid; gap: 28px; }
