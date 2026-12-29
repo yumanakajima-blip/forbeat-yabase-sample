@@ -30,16 +30,30 @@
   var ride = document.getElementById('top-ride');
   if (ride) {
     var stopBtn = document.querySelector('.video-stop');
-    var wanted = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var wanted = true;
     var showing = true;
+    var starts = ['pointerup', 'touchend', 'keydown'];
+    var retry = function (e) {
+      if (stopBtn.contains(e.target)) return;
+      wanted = true;
+      update();
+    };
+    var listen = function (on) {
+      starts.forEach(function (n) { document[on ? 'addEventListener' : 'removeEventListener'](n, retry); });
+    };
     var update = function () {
       stopBtn.textContent = wanted ? '動画を止める' : '動画を再生する';
       if (wanted && showing) {
-        ride.play().catch(function (e) { if (e.name === 'NotAllowedError') { wanted = false; stopBtn.textContent = '動画を再生する'; } });
+        ride.play().then(function () { listen(false); }, function (e) {
+          if (e.name !== 'NotAllowedError') return;
+          wanted = false;
+          stopBtn.textContent = '動画を再生する';
+          listen(true);
+        });
       } else { ride.pause(); }
     };
     stopBtn.hidden = false;
-    stopBtn.addEventListener('click', function () { wanted = !wanted; update(); });
+    stopBtn.addEventListener('click', function () { wanted = !wanted; listen(false); update(); });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (entries) { showing = entries[entries.length - 1].isIntersecting; update(); }).observe(ride);
     }

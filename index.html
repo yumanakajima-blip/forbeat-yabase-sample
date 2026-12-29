@@ -12,9 +12,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="page-index">
+<body class="page-index top-video">
 <a class="skip" href="#main">本文へ移る</a>
-<div class="draft"><p>確認用の初稿です。社名は未定で、物件の写真は生成画像です。</p><nav class="versions" aria-label="写真版と動画版の切り替え"><a href="index.html" aria-current="page">写真版</a><a href="index-video.html">動画版</a></nav></div>
+<div class="draft"><p>確認用の初稿です。社名は未定で、物件の写真は生成画像です。</p><nav class="versions" aria-label="写真版と動画版の切り替え"><a href="index-photo.html">写真版</a><a href="index.html" aria-current="page">動画版</a></nav></div>
 <header class="site-header">
   <a class="logo" href="index.html" aria-label="（社名未定） ホーム">
     <span class="logo-name">（社名未定）</span>
@@ -26,9 +26,13 @@
 </header>
 <main id="main">
 <section class="hero">
-  <figure class="hero-photo">
-    <img src="assets/img/akita-river.webp" width="1920" height="1280" alt="秋田市の中心部を流れる旭川と三丁目橋。右手に柳が下がっている" fetchpriority="high">
-    <figcaption>秋田市の旭川（あさひかわ）</figcaption>
+  <figure class="hero-photo hero-video">
+    <video id="top-ride" poster="assets/video/top-ride.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="秋田駅から旭川、八橋運動公園へ、レールの上を進む動画">
+      <source src="assets/video/top-ride-sp.mp4" type="video/mp4" media="(max-width: 899px) and (orientation: portrait)">
+      <source src="assets/video/top-ride.mp4" type="video/mp4">
+    </video>
+    <figcaption>AIで作成した演出です。<span class="nb">実際の風景とは異なります</span></figcaption>
+    <button class="video-stop" type="button" aria-controls="top-ride" hidden>動画を止める</button>
   </figure>
   <div class="hero-panel">
     <h1 class="tate">住まいを決める前に、<br>相談できます。</h1>
@@ -41,9 +45,9 @@
 </section>
 
 <section class="section feature">
-  <figure class="feature-photo">
-    <img src="assets/img/fy-exterior.webp" width="2000" height="1125" alt="斜め上から見た3階建てのマンション。二つの棟の間に中庭がある（生成画像）" loading="lazy">
-    <figcaption>生成画像によるイメージ</figcaption>
+  <figure class="feature-photo feature-video">
+    <video src="assets/video/intro.mp4" poster="assets/img/fy-exterior.webp" width="1280" height="720" controls playsinline preload="none" aria-label="フォルビート八橋の紹介動画。秋田駅から八橋までの街、建物、中庭、1LDKの順に映る"></video>
+    <figcaption>紹介動画（31秒、音が出ます）。<span class="nb">街はAIの演出、</span><span class="nb">建物と部屋は生成画像です</span></figcaption>
   </figure>
   <div class="feature-text">
     <h2 class="h2">募集中の物件</h2>
