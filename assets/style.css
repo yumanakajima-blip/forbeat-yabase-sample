@@ -45,6 +45,14 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
 .skip { position: absolute; left: 8px; top: -60px; background: var(--bg); padding: 8px 16px; z-index: 30; }
 .skip:focus { top: 8px; }
 .draft { font-size: 12px; line-height: 1.5; padding: 7px var(--inset); background: var(--soft); letter-spacing: .02em; }
+.draft p { margin: 0; }
+.versions { display: flex; gap: 24px; }
+.versions a { display: inline-flex; align-items: center; min-height: 44px; }
+.versions a[aria-current] { font-weight: 500; text-decoration: none; }
+@media (min-width: 900px) {
+  .draft { display: flex; justify-content: space-between; gap: 24px; }
+  .versions a { min-height: 0; padding: 7px 4px; margin-block: -7px; }
+}
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; min-width: 200px; padding: 12px 32px; border-radius: 6px; border: 1px solid var(--accent); font: 500 var(--base)/1.4 var(--gothic); letter-spacing: .08em; text-decoration: none; cursor: pointer; transition: background-color .2s; }
 .btn:active { transform: translateY(1px); }
@@ -87,6 +95,9 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
 .hero { position: relative; }
 .hero-photo img { height: 38svh; min-height: 240px; object-fit: cover; object-position: 30% 40%; }
 .hero-photo figcaption { position: absolute; right: var(--inset); top: 0; background: var(--bg); padding: 4px 12px; }
+.hero-video video { display: block; width: 100%; height: 38svh; min-height: 240px; object-fit: cover; object-position: 78% 100%; background: var(--soft); }
+.video-stop { position: absolute; right: var(--inset); top: 37px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 4px; background: var(--bg); color: var(--accent); font: 500 var(--xs)/1.4 var(--gothic); cursor: pointer; }
+.video-stop:hover { background: var(--soft); }
 .hero-panel { position: relative; background: var(--bg); margin: 0; padding: 32px var(--pad) 0; display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 20px; }
 .hero h1 { font-size: var(--display); line-height: 1.6; letter-spacing: .06em; white-space: nowrap; flex: none; margin: 0; }
 .hero-side { align-self: flex-end; max-width: 270px; }
@@ -95,6 +106,8 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
 .hero-link { display: inline-block; margin-top: 8px; padding: 10px 0; }
 @media (min-width: 900px) {
   .hero-photo img { height: calc(100svh - var(--head) - var(--strip)); min-height: 560px; max-height: 860px; object-position: 50% 45%; }
+  .hero-video video { height: calc(100svh - var(--head) - var(--strip)); min-height: 560px; max-height: 860px; object-position: 50% 100%; }
+  .video-stop { top: auto; bottom: 24px; }
   .hero-panel { position: absolute; left: var(--inset); bottom: -40px; margin: 0; width: 520px; padding: 52px 56px 64px 48px; }
   .hero-side { max-width: 230px; }
   .hero-side .btn { margin-top: 28px; min-width: 200px; }
@@ -130,6 +143,7 @@ small, .xs { font-size: var(--xs); line-height: 1.7; }
   .verbs a { gap: 24px; }
 }
 
+.feature-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--soft); }
 .feature-text { padding: 32px var(--pad) 0; }
 .feature-name { font-family: var(--mincho); font-weight: 500; font-size: var(--xl); line-height: 1.5; letter-spacing: .06em; margin: 16px 0 12px; }
 .feature-price { margin-top: 20px; }

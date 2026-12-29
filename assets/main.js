@@ -27,6 +27,25 @@
 
   window.addEventListener('beforeprint', function () { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); });
 
+  var ride = document.getElementById('top-ride');
+  if (ride) {
+    var stopBtn = document.querySelector('.video-stop');
+    var saving = navigator.connection && navigator.connection.saveData;
+    var wanted = !saving && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var showing = true;
+    var update = function () {
+      stopBtn.textContent = wanted ? '動画を止める' : '動画を再生する';
+      if (wanted && showing) {
+        ride.play().catch(function (e) { if (e.name === 'NotAllowedError') { wanted = false; stopBtn.textContent = '動画を再生する'; } });
+      } else { ride.pause(); }
+    };
+    stopBtn.hidden = false;
+    stopBtn.addEventListener('click', function () { wanted = !wanted; update(); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { showing = entries[entries.length - 1].isIntersecting; update(); }).observe(ride);
+    } else { update(); }
+  }
+
   var form = document.getElementById('contact-form');
   if (!form) return;
   var submit = form.querySelector('[type=submit]');
